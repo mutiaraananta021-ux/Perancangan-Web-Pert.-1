@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum Web - Unit 2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #34495e;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Materi Praktikum: List, Table, dan Multimedia</h1>
+
+    <h2>Lesson 1: Penerapan List</h2>
+    
+    <h3>1. Unordered List (Daftar Tanpa Urutan)</h3>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+    </ul>
+
+    <h3>2. Unordered List dengan Heading & Paragraf</h3>
+    <ul>
+        <li><h1>Sebuah Heading sebagai item list</h1></li>
+        <li><h2>Sebuah Heading level 2 sebagai item list</h2></li>
+        <li><p>Sebuah paragraf sebagai item list</p></li>
+    </ul>
+
+    <h3>3. Nested List (List di dalam List)</h3>
+    <ul>
+        <li>List item 1</li>
+        <li>List item 2</li>
+        <li>
+            List item 3
+            <ul>
+                <li>List item 3.1</li>
+                <li>List item 3.2</li>
+                <li>List item 3.3</li>
+            </ul>
+        </li>
+        <li>List item 4</li>
+    </ul>
+
+    <h3>4. Ordered List (Daftar Berurutan)</h3>
+    <ol>
+        <li>Langkah pertama</li>
+        <li>Langkah kedua</li>
+        <li>Langkah ketiga</li>
+        <li>Langkah selanjutnya</li>
+    </ol>
+
+    <h3>5. Ordered List dengan Atribut Type (Huruf Kapital)</h3>
+    <ol type="A">
+        <li>Langkah pertama</li>
+        <li>Langkah kedua</li>
+        <li>Langkah ketiga</li>
+        <li>Langkah selanjutnya</li>
+    </ol>
+
+    <h3>6. Ordered List Menggunakan Atribut Start</h3>
+    <ol start="7">
+        <li>Langkah ketujuh</li>
+        <li>Langkah kedelapan</li>
+        <li>Langkah kesembilan</li>
+        <li>Langkah selanjutnya</li>
+    </ol>
+
+    <h3>7. Ordered List Menggunakan Atribut Reversed (Urutan Terbalik)</h3>
+    <ol start="7" reversed>
+        <li>Langkah ketujuh</li>
+        <li>Langkah kedelapan</li>
+        <li>Langkah kesembilan</li>
+        <li>Langkah selanjutnya</li>
+    </ol>
+
+
+    <h2>Lesson 2: Penerapan Tabel</h2>
+
+    <h3>1. Struktur Dasar Tabel</h3>
+    <table>
+        <tr>
+            <th>Tahun</th>
+            <th>Juara 1</th>
+            <th>Juara 2</th>
+            <th>Juara 3</th>
+        </tr>
+        <tr>
+            <td>2018</td>
+            <td>Prancis</td>
+            <td>Kroasia</td>
+            <td>Belgium</td>
+        </tr>
+        <tr>
+            <td>2014</td>
+            <td>Jerman</td>
+            <td>Argentina</td>
+            <td>Belanda</td>
+        </tr>
+        <tr>
+            <td>2010</td>
+            <td>Spanyol</td>
+            <td>Belanda</td>
+            <td>Jerman</td>
+        </tr>
+    </table>
+
+    <h3>2. Spanning Cell (Menggunakan Colspan)</h3>
+    <table>
+        <tr>
+            <th>18:00</th>
+            <th>19:00</th>
+            <th>20:00</th>
+        </tr>
+        <tr>
+            <td colspan="2">Avenger Infinity Wars</td>
+            <td>It Chapter 2</td>
+        </tr>
+        <tr>
+            <td>One Piece: Stampede</td>
+            <td>Weathering With You</td>
+            <td>Gundala</td>
+        </tr>
+    </table>
+
+    <h3>3. Spanning Cell (Menggunakan Rowspan)</h3>
+    <table>
+        <tr>
+            <th rowspan="3">18:00</th>
+            <td>Avenger Infinity Wars</td>
+        </tr>
+        <tr>
+            <td>One Piece: Stampede</td>
+        </tr>
+        <tr>
+            <td>Gundala</td>
+        </tr>
+    </table>
+
+
+    <h2>Lesson 3: Latihan Menerapkan Gambar</h2>
+    <img src="https://satyaterrabhinneka.ac.id/assets/img/logo-universitas-satya-terra-bhinneka.png" 
+         alt="Universitas Satya Terra Bhinneka Logo" 
+         title="Logo ST Bhinneka" 
+         height="100px">
+
+
+    <h2>Lesson 4: Latihan Menampilkan Audio</h2>
+    <p>Pemutar Audio Sistem:</p>
+    <audio controls>
+        <source src="audio1.wav" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+
+    <h2>Lesson 5: Latihan Menampilkan Video</h2>
+    <p>Pemutar Video Sistem:</p>
+    <video width="400" controls>
+        <source src="video1.mp4" type="video/mp4">
+        Browser Anda tidak mendukung elemen video.
+    </video>
+
+</body>
+</html>
